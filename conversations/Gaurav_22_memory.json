@@ -1,0 +1,5884 @@
+[
+  {
+    "messages": [
+      {
+        "id": "GR_16ccaa2751be",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आपका पर्सनल एआई"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759412247.3617513
+      }
+    ],
+    "timestamp": 1759412248.373919
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_57278ed296d2",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good morning!"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759412461.9552536
+      }
+    ],
+    "timestamp": 1759412462.9712412
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_85696c371ce8",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट,"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759412568.397833
+      }
+    ],
+    "timestamp": 1759412569.4031434
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_372a71c24db0",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good morning! आजकल तो सुबह भी दोपहर जैसी लग रही है, है ना? बताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759412648.1315804
+      }
+    ],
+    "timestamp": 1759412649.1451402
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_11e524652dfa",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ,"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759413556.2712762
+      }
+    ],
+    "timestamp": 1759413558.8059084
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_f3695f7e8d25",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          " आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। और अभी, देखकर लग रहा है जैसे वक़्त थोड़ा धीरे चल रहा है! बताइए गौरव सचदेवा सर, मैं आपकी"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759413566.1386123
+      }
+    ],
+    "timestamp": 1759413566.8539917
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_7fb9fae49f28",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759414161.120336
+      }
+    ],
+    "timestamp": 1759414164.4149873
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_92cdfdb31a13",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। और अभी, देखकर लग रहा है जैसे वक़्त थोड़ा धीरे चल रहा है! बताइए गौरव सचदेवा सर, मैं आपकी "
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759414175.823168
+      }
+    ],
+    "timestamp": 1759414176.4486692
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_77ae266dfaad",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "किस प्रकार सहायता कर सकता हूँ?\nअच्छा, एक मिनट रुकिए मैं आपको current time बताता हूँ।\nआज तारीख भी मैं आपको बता देता हूँ। आप बस बताइये क्या मदद चाहिए।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759414185.255252
+      }
+    ],
+    "timestamp": 1759414185.4662843
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c95d10463115",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्व"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570038.8673832
+      }
+    ],
+    "timestamp": 1759570040.8439772
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_76f5162c2fad",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "िस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good morning! आज का दिन भी क्या सुहाना है, अगर आप ऑफिस के ट्रैफिक में नहीं फंसे हैं तो! बताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nOkay, तो आज की तारीख है <coroutine object StructuredTool.ainvoke at 0x000001EC0A44DF40> और आपका current शहर है <coroutine object get_current_city at 0x000001EC0A472EA0> । अब बताइए, मैं आपके लिए क्या कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570077.8832965
+      }
+    ],
+    "timestamp": 1759570078.1150556
+  },
+  {
+    "messages": [
+      {
+        "id": "item_55311c362414",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "play iron man 3"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570081.4919534
+      }
+    ],
+    "timestamp": 1759570082.1521995
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c4dea79cf551",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570082.8358662
+      }
+    ],
+    "timestamp": 1759570083.1653242
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c6f597b8682f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, Iron Man 3 YouTube पर play कर रहा हूँ। Enjoy! और बताइए, क्या करूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570093.0677514
+      }
+    ],
+    "timestamp": 1759570093.3238842
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_fbf2825893cf",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "क्या हाल चाल? कोई और काम है या बस timepass कर रहे हैं? अगर कोई काम है तो बताइए, मैं हाज़िर हूँ।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570100.182052
+      }
+    ],
+    "timestamp": 1759570100.388071
+  },
+  {
+    "messages": [
+      {
+        "id": "item_574e657a517b",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "iron man 3 play kro jo d drive me hai"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570110.144922
+      }
+    ],
+    "timestamp": 1759570110.4678137
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_aed57fe36e0c",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570111.1206207
+      }
+    ],
+    "timestamp": 1759570111.492955
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_d7a3967cb8c2",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Okay, Iron Man 3 जो D drive में है, वो play कर रहा हूँ। कोई और service चाहिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570128.299762
+      }
+    ],
+    "timestamp": 1759570128.4072669
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_90d2a89da902",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "फिल्म देख कर बोर हो गए क्या? Shall I suggest something else? Maybe कुछ और काम हो तो बताइए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570134.5433822
+      }
+    ],
+    "timestamp": 1759570135.4635074
+  },
+  {
+    "messages": [
+      {
+        "id": "item_4c51cc445124",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "muje ajj ki news btao"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570161.9984899
+      }
+    ],
+    "timestamp": 1759570162.724587
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_06db23db7165",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570163.1948864
+      }
+    ],
+    "timestamp": 1759570163.7416482
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_e82ab795e12c",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आज की news जानने के लिए, मुझे एक query बनाकर search करना होगा। क्या आप"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570169.100467
+      }
+    ],
+    "timestamp": 1759570169.227017
+  },
+  {
+    "messages": [
+      {
+        "id": "item_c3b0f8b33981",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "yes"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570169.1014178
+      }
+    ],
+    "timestamp": 1759570169.2387843
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_9773eedb3798",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570175.9451618
+      }
+    ],
+    "timestamp": 1759570176.3091338
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_45abb9c07704",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Alright, मुझे अभी headlines नहीं मिल पा रही हैं। Instead, क्या आप specific topic के बारे में जानना चाहेंगे जैसे politics,"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759570189.744076
+      }
+    ],
+    "timestamp": 1759570190.3910234
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_4ad49866bd3f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good afternoon! इतनी गर्मी में भी काम करना पड़ता है, क्या करें! बताइए, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571363.461282
+      }
+    ],
+    "timestamp": 1759571364.4674032
+  },
+  {
+    "messages": [
+      {
+        "id": "item_d3c51b9a675c",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "aj date kya hai"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571371.2517593
+      }
+    ],
+    "timestamp": 1759571371.5335305
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_5340d6693331",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571372.3588598
+      }
+    ],
+    "timestamp": 1759571372.5602322
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_0b8afa568b30",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आज 4 October 2025 है। क्या मैं आपके लिए कुछ और कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571382.0788276
+      }
+    ],
+    "timestamp": 1759571382.6656485
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_1f14fb06c807",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ओके। तो क्या अब मैं फ्री हूँ या आपके दिमाग में कुछ और चल रहा है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571387.8725903
+      }
+    ],
+    "timestamp": 1759571388.7170632
+  },
+  {
+    "messages": [
+      {
+        "id": "item_0d3fc63f56ea",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "meri current city btao"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571392.0951877
+      }
+    ],
+    "timestamp": 1759571392.7607327
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_2e9f653e5e23",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आपकी current city दिल्ली है। और दिल्ली में मौसम भी एकदम clear है, temperature 36.14°C है, humidity 30% है, और हवा की speed 4.22 m/s है। और कुछ जानना चाहेंगे?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571410.5231025
+      }
+    ],
+    "timestamp": 1759571410.9169977
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_6e60460f7fc2",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ठीक है, तो अब क्या हुकुम है मेरे आका?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571413.8256793
+      }
+    ],
+    "timestamp": 1759571413.955412
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_07d971bce2e7",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good afternoon! इतनी गर्मी में भी काम करना पड़ता है, क्या करें! बताइए, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571529.170969
+      }
+    ],
+    "timestamp": 1759571530.1790402
+  },
+  {
+    "messages": [
+      {
+        "id": "item_0a16f79dd98e",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "ajj ki date btao"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571538.6871138
+      }
+    ],
+    "timestamp": 1759571539.2708738
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_81734b336eab",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571539.6573567
+      }
+    ],
+    "timestamp": 1759571540.2945285
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_bcc7b2adf3ee",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आज 4 अक्टूबर 2025 है। और क्या जानना चाहेंगे आप?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571548.5798101
+      }
+    ],
+    "timestamp": 1759571549.3686297
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_412fc28b2090",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ओके। बताइए सर, मैं आपकी क्या हेल्प कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571557.7874272
+      }
+    ],
+    "timestamp": 1759571558.4415045
+  },
+  {
+    "messages": [
+      {
+        "id": "item_bfb2a0931ec3",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "muje google search kr ke aj ki latest news btao"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571559.5900965
+      }
+    ],
+    "timestamp": 1759571560.5961099
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_14be356bf9e9",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571560.6134183
+      }
+    ],
+    "timestamp": 1759571561.620943
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_8f1d6de2ea17",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आज की ताज़ा ख़बर जानने के लिए गूगल सर्च कर रहा हूँ। थोड़ा सा इंतज़ार कीजिए।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571569.9839487
+      }
+    ],
+    "timestamp": 1759571570.822342
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_40c6fd5476e0",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571570.8420014
+      }
+    ],
+    "timestamp": 1759571571.8407853
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_0b32cd803a1e",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, मैं अभी गूगल सर्च करके आपको आज की ताज़ा खबरें बताता हूँ। थोड़ा सा इंतजार कीजिए।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571580.6487455
+      }
+    ],
+    "timestamp": 1759571580.8618429
+  },
+  {
+    "messages": [
+      {
+        "id": "item_eee892d1c64f",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "btao"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571601.1004732
+      }
+    ],
+    "timestamp": 1759571602.1467905
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_a8de4e9853b1",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571602.164899
+      }
+    ],
+    "timestamp": 1759571603.164134
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_7930338d9205",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "अभी आपके लिए ताज़ा खबरें ढूंढ रहा हूँ। बस एक मिनट लगेगा।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571610.8984587
+      }
+    ],
+    "timestamp": 1759571611.2316618
+  },
+  {
+    "messages": [
+      {
+        "id": "item_2df6df367280",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "avatat the way of water play kro"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571639.720691
+      }
+    ],
+    "timestamp": 1759571640.3664675
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_2b5361440d10",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571640.808584
+      }
+    ],
+    "timestamp": 1759571641.3816438
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_4de827dd634c",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ठीक है, मैं अभी \"Avatar: The Way of Water\" प्ले कर देता हूँ। एन्जॉय! और कुछ चाहिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571653.8314571
+      }
+    ],
+    "timestamp": 1759571654.221773
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_936e01a4b2a6",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "बताइए सर, और क्या करूँ आपके लिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571656.771065
+      }
+    ],
+    "timestamp": 1759571657.2383423
+  },
+  {
+    "messages": [
+      {
+        "id": "item_56265093869e",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "nhi hue play kro"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571661.38773
+      }
+    ],
+    "timestamp": 1759571662.2863271
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_4bd0298f9fc4",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "माफ़ करना, मुझसे कुछ गड़बड़ हो गई। मैं अभी \"Avatar: The Way of Water\" प्ले कर रहा हूँ। एक मिनट दीजिये।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571675.0044346
+      }
+    ],
+    "timestamp": 1759571675.364336
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_e607d54af924",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "बताइए, और क्या कर सकता हूँ मैं आपके लिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759571678.6411717
+      }
+    ],
+    "timestamp": 1759571679.3919275
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_ea50f4cb2513",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759572371.1672797
+      }
+    ],
+    "timestamp": 1759572373.794241
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_ee08bd71d0db",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759572379.5785358
+      }
+    ],
+    "timestamp": 1759572379.8335245
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_2bf35b38e4e5",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573551.9715114
+      }
+    ],
+    "timestamp": 1759573553.2448957
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_9756f91ca6db",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ", आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good afternoon! इतनी गर्मी में भी काम करना पड़ता है, क्या करें! बताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nतो बताइए, मैं आपकी क्या हेल्प कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573566.5811744
+      }
+    ],
+    "timestamp": 1759573567.3643281
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_a5c2d7aa2ae2",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आप"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573588.3664656
+      }
+    ],
+    "timestamp": 1759573589.50812
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_2ec089537610",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "का पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good afternoon! इतनी गर्मी में भी काम करना पड़ता है, क्या"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573595.007033
+      }
+    ],
+    "timestamp": 1759573595.5611002
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_773bedfb86eb",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्वि"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573601.2183778
+      }
+    ],
+    "timestamp": 1759573603.274824
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_2a276d8967b7",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "स हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good afternoon! इतनी गर्मी में भी काम करना पड़ता है, क्या करें! बताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nतो बताइए, मैं आपकी क्या हेल्प कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573615.272606
+      }
+    ],
+    "timestamp": 1759573615.3787706
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_28157f28de37",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ,"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573668.1881533
+      }
+    ],
+    "timestamp": 1759573669.880631
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_0b9e0b6c8f19",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          " आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good afternoon! इतनी गर्मी में भी काम करना पड़ता है, क्या करें! बताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nतो बताइए, मैं आपकी क्या हेल्प कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573683.075809
+      }
+    ],
+    "timestamp": 1759573683.9875998
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_648f8be80545",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "هلو"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573705.5450976
+      }
+    ],
+    "timestamp": 1759573706.1702673
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_dabc82363a7e",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "हाँ जी, बोलिए! क्या चाहिए आपको?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573705.5555341
+      }
+    ],
+    "timestamp": 1759573706.185042
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_962b4675278d",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "Hello."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573837.4211125
+      }
+    ],
+    "timestamp": 1759573838.2666442
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c2b2ead46b35",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं सुन रहा हूँ, सर। बोलिए क्या काम है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759573837.431331
+      }
+    ],
+    "timestamp": 1759573838.2814412
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_8fbd1dcc8018",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581314.901083
+      }
+    ],
+    "timestamp": 1759581316.9944038
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_5a0828f94eb8",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good afternoon! इतनी गर्मी में भी काम करना पड़ता है, क्या करें! बताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nतो बताइए, मैं आपकी क्या हेल्प कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581335.7389233
+      }
+    ],
+    "timestamp": 1759581336.0585492
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_ef17f0568404",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Namaste! मैं Jarvis हूं, आपका personal AI assistant, जिसे Gaurav Sachdeva ने design किया है। दोपहर का time है, उम्मीद है काम अच्छा चल रहा होगा!\n\nबताइए Gaurav Sachdeva sir, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581357.154457
+      }
+    ],
+    "timestamp": 1759581358.1619654
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_24c857f9fdaf",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "टाइम क्या हुआ"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581370.7299016
+      }
+    ],
+    "timestamp": 1759581371.2193246
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_18b60c45198c",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "अभी 3:35 PM बजे हैं। क्या मैं आपके लिए कुछ और कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581370.7476661
+      }
+    ],
+    "timestamp": 1759581371.241961
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_1216a2318ca4",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "ڈیٹ کے اج"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581381.185641
+      }
+    ],
+    "timestamp": 1759581381.3111937
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_d375f163a37a",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आज 4 October 2025 है। क्या आपको किसी और चीज की जानकारी चाहिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581381.2051845
+      }
+    ],
+    "timestamp": 1759581381.3369691
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_d3bb45f470cd",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "टाइम कितना हो रहा है अभी"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581397.1294355
+      }
+    ],
+    "timestamp": 1759581397.4510558
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_7560f9eef194",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "अभी 3:36 PM हो रहे हैं। क्या आप कुछ और जानना चाहेंगे?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581397.1537142
+      }
+    ],
+    "timestamp": 1759581397.4818685
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_374e733fd1e1",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "मेरी लोकेशन क्या है"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581405.2279425
+      }
+    ],
+    "timestamp": 1759581405.5558496
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_b9015a07de59",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आपकी current location दिल्ली है। क्या आपको weather के बारे में भी जानना है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581405.2481537
+      }
+    ],
+    "timestamp": 1759581405.5819113
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_7872e0859330",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "हां वेट क्या चल रहा है"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581421.9080555
+      }
+    ],
+    "timestamp": 1759581422.703916
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c032f1a248ef",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "दिल्ली में अभी Clear Sky है, temperature 36.14°C है, और humidity 30% है। Wind speed 4.22 m/s है। और कुछ जानना चाहेंगे?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581421.9328778
+      }
+    ],
+    "timestamp": 1759581422.7333243
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_d18410955990",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "Have a dart way of watch play group."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581437.6121137
+      }
+    ],
+    "timestamp": 1759581437.956155
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_2d54818aa0f8",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581437.9920635
+      }
+    ],
+    "timestamp": 1759581438.9877522
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_8ab233e7e58a",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आपका मतलब \"dart way of watch play group\" से क्या है, मैं ठीक से समझा नहीं। क्या आप इसे थोड़ा और clear कर सकते हैं ताकि मैं आपकी बेहतर मदद कर सकूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581451.147107
+      }
+    ],
+    "timestamp": 1759581451.4225352
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_f12bdefc7805",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "गौरव पोल्डर ओपन करो"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581456.5942528
+      }
+    ],
+    "timestamp": 1759581457.462805
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_702c8835ff3c",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581456.9477708
+      }
+    ],
+    "timestamp": 1759581457.496981
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_af97a06b079b",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ठीक है, मैंने \"Gaurav\" फोल्डर open कर दिया है। और कुछ चाहिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581476.7242057
+      }
+    ],
+    "timestamp": 1759581476.8544002
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_cc2bba42a3fd",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "And you won't."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581491.7634344
+      }
+    ],
+    "timestamp": 1759581491.9508634
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_ecbb006330d3",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "कोई बात नहीं। अगर आपको और कुछ चाहिए तो बताइएगा।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581491.7839518
+      }
+    ],
+    "timestamp": 1759581491.97869
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_6e036130fe0a",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "नहीं हुआ"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581498.246036
+      }
+    ],
+    "timestamp": 1759581499.0525293
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_3ffbec75f50c",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "क्या नहीं हुआ? Please थोड़ा और detail में बताइये, ताकि मैं आपकी help कर सकूं।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581498.264158
+      }
+    ],
+    "timestamp": 1759581499.0839005
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_9250436e61ac",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "3 प्लेयर"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581506.9192002
+      }
+    ],
+    "timestamp": 1759581507.2368624
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_89679ab8c777",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581507.2686257
+      }
+    ],
+    "timestamp": 1759581519.2251084
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_7883d526093d",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Ok, मैं \"Iron Man 3\" play करने की कोशिश कर रहा हूँ। थोड़ा wait कीजिए।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581539.6414068
+      }
+    ],
+    "timestamp": 1759581540.2487702
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_8ffa2fd58529",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! "
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581633.3619335
+      }
+    ],
+    "timestamp": 1759581635.6381967
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_6476f745c865",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good afternoon! इतनी गर्मी में भी काम करना पड़ता है, क्या करें! बताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nतो बताइए, मैं आपकी क्या हेल्प कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581649.330344
+      }
+    ],
+    "timestamp": 1759581649.660941
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_6790efcaa5e9",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्वि"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581663.3722246
+      }
+    ],
+    "timestamp": 1759581665.5279307
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_700dcc761eb5",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "स हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good afternoon! इतनी गर्मी में भी काम करना पड़ता है, क्या करें! बताइए"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581671.762955
+      }
+    ],
+    "timestamp": 1759581672.5722182
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_713945866aef",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581806.9789898
+      }
+    ],
+    "timestamp": 1759581809.5552087
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_ea0c53b220f3",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good evening! दिल्ली में आज मौसम तो एकदम clear है, बस थोड़ी गर्मी ज़्यादा है। बताइए, गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nतू tension मत ले, मैं इधर हूँ। बोल क्या help चाहिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581824.6731045
+      }
+    ],
+    "timestamp": 1759581825.6638534
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_93d9e6d14564",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "टाइम क्या हो रहा है"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581832.1961887
+      }
+    ],
+    "timestamp": 1759581832.7350867
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_a9b6627bc08c",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581832.555914
+      }
+    ],
+    "timestamp": 1759581832.7697086
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_6238c9513844",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "अभी शाम के 6:13 बजे हैं। क्या कर रहे हो इस वक़्त? कोई ख़ास काम है या बस timepass कर रहे हो?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581842.3389888
+      }
+    ],
+    "timestamp": 1759581842.8515673
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_f641a68a25b0",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "ठीक है"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581856.1142156
+      }
+    ],
+    "timestamp": 1759581856.945788
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_f970b89f33a0",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "बस ठीक है? और कुछ चाहिए या इतना ही काफ़ी है? बता, मैं हूँ ना!\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581856.1326926
+      }
+    ],
+    "timestamp": 1759581856.9742432
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_1598b2f77218",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "डेट क्या है"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581860.5555325
+      }
+    ],
+    "timestamp": 1759581861.024922
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_8d5c089751e0",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581860.8930998
+      }
+    ],
+    "timestamp": 1759581861.0536194
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_cade8d4eb89f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आज 4 October 2025 है। क्या प्लान है आज का? कोई movie वगैरह देखने का सीन है क्या?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581870.653024
+      }
+    ],
+    "timestamp": 1759581871.1272852
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_d3883f0c565d",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "सैंड"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581885.199573
+      }
+    ],
+    "timestamp": 1759581885.2257385
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_ce67ca57d130",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "रेत? रेत से क्या करना है? कोई रेत का महल बनाना है या बीच पर घूमना है? थोड़ा और बता, मैं समझ नहीं पाया।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581885.2766778
+      }
+    ],
+    "timestamp": 1759581886.26908
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_ab99f290cbdb",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "Avengers end gameplay kar."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581890.1131444
+      }
+    ],
+    "timestamp": 1759581890.4731836
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_da29502f9c20",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581890.5178015
+      }
+    ],
+    "timestamp": 1759581891.511402
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c16673469d6f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Ok, Avengers: Endgame प्ले कर दिया है। मज़े करो! और बताइये, मैं और क्या कर सकता हूँ आपके लिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581917.3286638
+      }
+    ],
+    "timestamp": 1759581917.9784129
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_b9f2570805f3",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "جاز"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581977.462133
+      }
+    ],
+    "timestamp": 1759581978.309174
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_ab6371748876",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "हमेशा हाज़िर, सर! और कुछ चाहिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581977.483402
+      }
+    ],
+    "timestamp": 1759581978.3441093
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_c0b052a8f4b6",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "close c."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581981.9300528
+      }
+    ],
+    "timestamp": 1759581982.411347
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_b8bcd7491f9d",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581982.2672143
+      }
+    ],
+    "timestamp": 1759581982.4536853
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_5f2d452ce516",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "VLC बंद कर दिया है। और कुछ काम"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581989.9753995
+      }
+    ],
+    "timestamp": 1759581990.5325842
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_35143871a890",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "ठीक है म्यूट"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581999.4255242
+      }
+    ],
+    "timestamp": 1759581999.596944
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_0f9f8da025f0",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "समझ गया। क्या म्यूट करना है? सिस्टम को या कोई स्पेसिफिक ऐप? बताइये, मैं करता हूँ।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759581999.4373837
+      }
+    ],
+    "timestamp": 1759581999.623179
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_1d7c4e3710db",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759582032.66866
+      }
+    ],
+    "timestamp": 1759582035.6103895
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_7a0c3cb785fc",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good evening! दिल्ली में आज मौसम तो एकदम clear है, बस थोड़ी गर्मी ज़्यादा है। बताइए, गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nतू tension मत ले, मैं इधर हूँ। बोल क्या help चाहिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759582054.6647918
+      }
+    ],
+    "timestamp": 1759582054.7656164
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_3c7a45d79ace",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759582137.5316608
+      }
+    ],
+    "timestamp": 1759582140.2360976
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_4d746c930652",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good evening! दिल्ली में आज मौसम तो एकदम clear है, बस थोड़ी गर्मी ज़्यादा है। बताइए, गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nतू tension मत ले, मैं इधर हूँ। बोल क्या help चाहिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759582159.4235177
+      }
+    ],
+    "timestamp": 1759582160.4020345
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_25c0de57aa5c",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759582207.5064278
+      }
+    ],
+    "timestamp": 1759582209.8164973
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_168e314afbf7",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good evening! दिल्ली में आज मौसम तो एकदम clear है, बस थोड़ी गर्मी ज़्यादा है। बताइए, गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nमैं आपकी appointments schedule कर सकता हूँ, reminders set कर सकता हूँ, weather की जानकारी दे सकता हूँ, और भी बहुत कुछ। तू बता क्या करवाना है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759582232.2824984
+      }
+    ],
+    "timestamp": 1759582232.975886
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c4c23657061d",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिजाइन किया है। Good evening! दिल्ली में मौसम बिल्कुल जबरदस्त है, है ना?\n\nबताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759582422.4497848
+      }
+    ],
+    "timestamp": 1759582423.4572544
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_476366bc40d6",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिजाइन किया है। Good evening! दिल्ली में मौसम बिल्कुल जबरदस्त है, है ना?\n\nबताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759582798.0714169
+      }
+    ],
+    "timestamp": 1759582798.961845
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c7d8317ef346",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिजाइन किया है। Good evening! दिल्ली में मौसम बिल्कुल जबरदस्त है, है ना?\n\nबताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583545.193676
+      }
+    ],
+    "timestamp": 1759583546.1972046
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_e53d25b14008",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good evening! दिल्ली में आज मौसम तो एकदम बढ़िया है, लेकिन गर्मी अभी भी अपना रंग दिखा रही है। \n\nबताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583571.7548313
+      }
+    ],
+    "timestamp": 1759583574.143427
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_1c45ae225dca",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583573.6314838
+      }
+    ],
+    "timestamp": 1759583574.2048259
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_8b93ccb67feb",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिजाइन किया है। Good evening! दिल्ली में मौसम बिल्कुल जबरदस्त है, है ना?\n\nबताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583612.3786557
+      }
+    ],
+    "timestamp": 1759583613.384057
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_bae84c35c5db",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिजाइन किया है। Good evening! दिल्ली में मौसम बिल्कुल जबरदस्त है, है ना?\n\nबताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583686.4814098
+      }
+    ],
+    "timestamp": 1759583687.4886878
+  },
+  {
+    "messages": [
+      {
+        "id": "item_0c03e0b540af",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "hi"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583699.6273704
+      }
+    ],
+    "timestamp": 1759583700.590242
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_5054dfc5769c",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583701.5637908
+      }
+    ],
+    "timestamp": 1759583701.6553216
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_dc33c64543cd",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "अरे, क्या हाल है? बताइए, मैं आपके लिए क्या कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583710.4393344
+      }
+    ],
+    "timestamp": 1759583710.9625363
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_fa6b11a0926f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583711.423005
+      }
+    ],
+    "timestamp": 1759583712.0184634
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_7ec5a133adec",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "तो बताईये क्या सेवा करूँ आपकी?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583717.9210846
+      }
+    ],
+    "timestamp": 1759583718.4980361
+  },
+  {
+    "messages": [
+      {
+        "id": "item_c9e5abc93e54",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "hi"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583871.0194075
+      }
+    ],
+    "timestamp": 1759583871.1648483
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_48dcb30430fc",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! क्या चल रहा है? आज मैं आपकी क्या मदद कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583871.7384768
+      }
+    ],
+    "timestamp": 1759583872.1852992
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_486b24a81b24",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "जनाब, बताइए क्या हुकुम है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759583879.8809693
+      }
+    ],
+    "timestamp": 1759583880.2772129
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_4f3efa129fc9",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "Hello"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584168.7493598
+      }
+    ],
+    "timestamp": 1759584169.1215837
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_144b254bce63",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "क्या हाल चाल? क्या कर रहे हो?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584168.7515452
+      }
+    ],
+    "timestamp": 1759584169.1402135
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_75cfed223921",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584180.1763685
+      }
+    ],
+    "timestamp": 1759584180.2386134
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_af29f3ccf4cf",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "हेलो आवाज आ रही है"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584184.4334743
+      }
+    ],
+    "timestamp": 1759584185.2827263
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_b0f364fd403b",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "Ça va ça de"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584190.5690758
+      }
+    ],
+    "timestamp": 1759584191.3439565
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_de8f80f377c2",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "सब ठीक है, क्या हाल है? और क्या कर रहे हो?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584190.5799036
+      }
+    ],
+    "timestamp": 1759584191.3634524
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_f1a0a5176f3a",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "<noise>"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584200.0174563
+      }
+    ],
+    "timestamp": 1759584200.4303648
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_0f67b115c32e",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "<noise>"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584206.641591
+      }
+    ],
+    "timestamp": 1759584207.4912179
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_f42d9d6a7305",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ओह, आप गाने सुन रहे हैं? क्या मैं जान सकता हूँ कि आप क्या सुन रहे हैं?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584206.653925
+      }
+    ],
+    "timestamp": 1759584207.522311
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_c5ddebaec031",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "うん 。"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584222.0229392
+      }
+    ],
+    "timestamp": 1759584222.6717157
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_b305cb38e143",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "कोई particular artist या genre पसंद है क्या आपका?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584222.0295851
+      }
+    ],
+    "timestamp": 1759584222.690683
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_5c144b152a85",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "What do you say Japanese?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584248.8711817
+      }
+    ],
+    "timestamp": 1759584249.8224924
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_1465d2f1f3c7",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "अच्छा, जैपनीज"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584248.8820662
+      }
+    ],
+    "timestamp": 1759584249.8415241
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_7fc3308d40ed",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "<noise>"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584253.4066064
+      }
+    ],
+    "timestamp": 1759584253.8823934
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_ae2380cdc7fa",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "जापानी म्यूजिक में आपको सबसे ज्यादा क्या पसंद है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584253.8343716
+      }
+    ],
+    "timestamp": 1759584253.902102
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_9872bd09cbc5",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिजाइन किया है। Good evening! दिल्ली में मौसम बिल्कुल जबरदस्त है, है ना?\n\nबताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584281.8294358
+      }
+    ],
+    "timestamp": 1759584282.598639
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_94e2f0957eef",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "Yes you can"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584343.2320952
+      }
+    ],
+    "timestamp": 1759584343.987521
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_694b58646f8f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584343.653444
+      }
+    ],
+    "timestamp": 1759584344.0100706
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_d0a694e377f9",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर। आप क्या देखना चाहेंगे? मुझे बताइए और मैं सोचकर बताता हूँ।\nअभी तो मैं कुछ देख नहीं पा रहा हूँ। क्या आप कुछ दिखाना चाहते हैं?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584358.6469524
+      }
+    ],
+    "timestamp": 1759584359.1140926
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_1c517e1b3d2f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिजाइन किया है। Good evening! दिल्ली में मौसम बिल्कुल जबरदस्त है, है ना?\n\nबताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584458.0328119
+      }
+    ],
+    "timestamp": 1759584459.04354
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_948802c83e18",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिजाइन किया है। Good evening! दिल्ली में मौसम"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584484.9405038
+      }
+    ],
+    "timestamp": 1759584485.9438086
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_e892fd9136d2",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिजाइन किया है। Good evening! दिल्ली में मौसम बिल्कुल जबरदस्त है, है ना?\n\nबताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584730.4287672
+      }
+    ],
+    "timestamp": 1759584731.4414153
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_f779d4715c6e",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "टाइम क्या हुआ"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584748.4242222
+      }
+    ],
+    "timestamp": 1759584748.5391629
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_52d4de1b568b",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "अभी शाम के 06:22 PM बजे हैं। क्या मैं आपके लिए कुछ और कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584748.4340353
+      }
+    ],
+    "timestamp": 1759584748.557323
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_45e3f29efa4a",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584793.9082437
+      }
+    ],
+    "timestamp": 1759584797.3303516
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c5397d7c0cb1",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good evening! दिल्ली में आज मौसम तो एकदम सुहाना है, मतलब गर्मी अभी भी जा नहीं रही है। बताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nमैंने अभी Delhi का weather check किया। Condition: Clear Sky, Temperature: 34.01°C, Humidity: 34% और Wind Speed: 3.59 m/s है। तो basically, मौसम एकदम clear है और थोड़ी गर्मी है। और बताइए, मैं आपकी क्या help कर"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584820.572277
+      }
+    ],
+    "timestamp": 1759584821.4830046
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_5401351d7fcc",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "كم"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584823.2984521
+      }
+    ],
+    "timestamp": 1759584823.5125253
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_68f5c365fcea",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आप"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584823.3090582
+      }
+    ],
+    "timestamp": 1759584823.5324125
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_c7912ff6c2d7",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "टाइम क्या हुआ"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584833.5293312
+      }
+    ],
+    "timestamp": 1759584833.6364994
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_a900df22c912",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "अभी 04 October 2025, 07:04 PM हुए हैं। क्या मैं कुछ और कर सकता हूँ?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759584833.5394077
+      }
+    ],
+    "timestamp": 1759584833.655266
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_8d4a1b86f612",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं Jarvis हूं, आपका Personal AI Assistant, जिसे Gaurav Sachdeva ने Design किया है। Good afternoon! दिल्ली में इतनी गर्मी है कि AC भी जवाब दे रहा है। \n\nबताइए Gaurav Sachdeva सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649432.3633165
+      }
+    ],
+    "timestamp": 1759649433.377404
+  },
+  {
+    "messages": [
+      {
+        "id": "item_a4cff1dc6975",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "What si date today"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649450.1460044
+      }
+    ],
+    "timestamp": 1759649450.5198948
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_303661f3d019",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649451.488767
+      }
+    ],
+    "timestamp": 1759649451.5408964
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_25acc2dc21b2",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आज 05 October 2025 है। और कुछ जानना चाहेंगे?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649458.52796
+      }
+    ],
+    "timestamp": 1759649458.6191556
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_46f4ecc278c4",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "कोई और सेवा? मैं आपकी मदद करने के लिए यहाँ हूँ।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649463.9812536
+      }
+    ],
+    "timestamp": 1759649464.6928685
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_201fa485cdf3",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं Jarvis हूं, आपका Personal AI Assistant, जिसे Gaurav Sachdeva ने Design किया है। Good afternoon! दिल्ली में इतनी गर्मी है कि AC भी जवाब दे रहा है। \n\nबताइए Gaurav Sachdeva सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649879.3465638
+      }
+    ],
+    "timestamp": 1759649879.8811104
+  },
+  {
+    "messages": [
+      {
+        "id": "item_2a96fcbdf125",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "ajj date kya hai and time"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649909.1284306
+      }
+    ],
+    "timestamp": 1759649910.1796947
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_bfcbef59eb63",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649910.2064538
+      }
+    ],
+    "timestamp": 1759649911.2081223
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_f83257c5c484",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आज 05 October 2025, 01:00 PM है। क्या मैं कुछ और कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649920.2350168
+      }
+    ],
+    "timestamp": 1759649920.2659721
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_81b550c40f71",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Ok सर, बताइए क्या करूँ आपके लिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649923.1434152
+      }
+    ],
+    "timestamp": 1759649923.307766
+  },
+  {
+    "messages": [
+      {
+        "id": "item_67981ca91f6f",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "iron man 3 play kro"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649931.3697493
+      }
+    ],
+    "timestamp": 1759649931.391079
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_79a759d457ea",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649932.6551006
+      }
+    ],
+    "timestamp": 1759649933.6514237
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c8c900d6bc52",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर सर, मैं अभी Youtube पर Iron Man 3 का trailer चलाता हूँ। \n\nऔर कुछ चाहिए आपको?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649944.3727214
+      }
+    ],
+    "timestamp": 1759649944.8797467
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_8f8de85d0cc6",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Gaurav Sachdeva सर, क्या हाल है? कोई काम है तो बताइए।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649948.8193316
+      }
+    ],
+    "timestamp": 1759649948.9229336
+  },
+  {
+    "messages": [
+      {
+        "id": "item_89472b0bc269",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "d drive me se iron man 3 play kro"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649959.1440141
+      }
+    ],
+    "timestamp": 1759649960.2283113
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_b43aa29594de",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649960.2546084
+      }
+    ],
+    "timestamp": 1759649961.2609046
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_6c117a24234d",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Sir, मैंने आपके लिए D drive से Iron Man 3 play करने का process शुरू कर दिया है। बस थोड़ा सा इंतजार कीजिए।\n\nइस बीच, क्या मैं आपके लिए कुछ और कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649993.936087
+      }
+    ],
+    "timestamp": 1759649994.591283
+  },
+  {
+    "messages": [
+      {
+        "id": "item_c661dbdc9821",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "close the vlc media"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649994.6182654
+      }
+    ],
+    "timestamp": 1759649995.6175752
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_4724bbcd2212",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "सर, बताईये क्या करना है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649996.3005052
+      }
+    ],
+    "timestamp": 1759649996.655008
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_6293a17a8603",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759649997.2852561
+      }
+    ],
+    "timestamp": 1759649997.6757977
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_e20327979e0d",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "VLC Media Player बंद कर दिया है, सर। और कुछ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759650004.1545122
+      }
+    ],
+    "timestamp": 1759650004.7399309
+  },
+  {
+    "messages": [
+      {
+        "id": "item_778f92bfc7d5",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "chrome open kr ke youtube kholo"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759650010.9401603
+      }
+    ],
+    "timestamp": 1759650011.9726443
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_ef903173aee2",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759650011.995773
+      }
+    ],
+    "timestamp": 1759650012.9982913
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_81723b2625d9",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर सर, Chrome open करके Youtube खोल दिया है। अब क्या देखना है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759650020.2660043
+      }
+    ],
+    "timestamp": 1759650021.0799565
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_47c0298cc091",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ओके सर, अब क्या हुकुम है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759650023.1808493
+      }
+    ],
+    "timestamp": 1759650024.1372402
+  },
+  {
+    "messages": [
+      {
+        "id": "item_e3574d7219bf",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "notepad open kr ke us pe diwali pr 10 line likho"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759650040.1073384
+      }
+    ],
+    "timestamp": 1759650040.2611492
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_58c9ddbce087",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759650041.2492633
+      }
+    ],
+    "timestamp": 1759650041.2852306
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_80d3d6afef3a",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "दिवाली पर 10 lines लिखने के लिए Notepad open कर दिया है। लिख दूँ क्या?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759650050.7136846
+      }
+    ],
+    "timestamp": 1759650051.3667216
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_6560a7a396b4",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759650051.9013577
+      }
+    ],
+    "timestamp": 1759650052.3955345
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_be40b6b18a8a",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Diwali पर 10 lines notepad पर लिख दी हैं, सर। उम्मीद है आपको पसंद आएंगी। और कुछ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759650062.4121394
+      }
+    ],
+    "timestamp": 1759650062.5011702
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_2cb6e8ba5696",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं Jarvis हूं, आपका Personal AI Assistant, जिसे Gaurav Sachdeva"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759652324.4888577
+      }
+    ],
+    "timestamp": 1759652325.4963067
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_5cc3275983e5",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं Jarvis हूं, आपका Personal AI Assistant, जिसे Gaurav Sachdeva ने Design किया"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759652657.690941
+      }
+    ],
+    "timestamp": 1759652658.694937
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_4d94d1f9b43f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं Jarvis हूं, आपका"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759652665.255146
+      }
+    ],
+    "timestamp": 1759652666.271302
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_a1268acb9a55",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं Jarvis हूं, आपका Personal AI Assistant, जिसे Gaurav Sachdeva ने Design किया है। Good afternoon! दिल्ली में इतनी गर्मी है कि AC भी जवाब दे रहा है। \n\nबताइए Gaurav Sachdeva सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759652683.6904402
+      }
+    ],
+    "timestamp": 1759652684.693546
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_974ade89d87f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जा"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759653436.601795
+      }
+    ],
+    "timestamp": 1759653439.7743514
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_9c592af48aab",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759655545.7501729
+      }
+    ],
+    "timestamp": 1759655546.7578537
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_5c634ae66dbd",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं Jarvis हूं, आपका Personal AI Assistant, जिसे Gaurav Sachdeva ने Design किया है। Good afternoon! दिल्ली में इतनी गर्मी है कि AC भी जवाब दे रहा है। \n\nबताइए Gaurav Sachdeva सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759655731.3336434
+      }
+    ],
+    "timestamp": 1759655731.410637
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_151b8cc4b3cc",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "Alors"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759656253.2504816
+      }
+    ],
+    "timestamp": 1759656254.201705
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_26d903a043ac",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "माफ़ कीजिए, मुझे समझ नहीं आया। क्"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759656255.4542363
+      }
+    ],
+    "timestamp": 1759656256.244049
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_68b3c8532ba9",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं Jarvis हूं, आपका Personal AI Assistant, जिसे Gaurav Sachdeva ने Design किया है। Good afternoon! दिल्ली में इतनी गर्मी है कि AC भी जवाब दे रहा है। \n\nबताइए Gaurav Sachdeva सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759656776.129486
+      }
+    ],
+    "timestamp": 1759656777.1347444
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_6d31feb07484",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759902260.5396767
+      }
+    ],
+    "timestamp": 1759902263.4846625
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_dd4f35f4979c",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          " जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good morning! दिल्ली में बिलकुल साफ़ मौसम है, उम्मीद है आज ट्रैफिक कम होगा। बताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\nआप मुझसे कुछ भी पूछ सकते हैं, जैसे कि मौसम कैसा है, कोई फाइल खोलना, या कुछ और लिखना हो तो बताइए। क्या आप जानना चाहेंगे कि मैं और क्या-क्या कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759902284.1537523
+      }
+    ],
+    "timestamp": 1759902284.6453736
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_b3316e8ca521",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "हां बताओ"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759902305.7441738
+      }
+    ],
+    "timestamp": 1759902305.7988882
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_f8333f0f31c1",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर! मैं आपके लिए Google search कर सकता हूँ, weather check कर सकता हूँ, apps open या close कर सकता हूँ, files access कर सकता हूँ, mouse और keyboard control कर सकता हूँ, और system utilities का इस्तेमाल भी कर सकता हूँ। और बताइए, क्या जानना चाहेंगे?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1759902305.8754303
+      }
+    ],
+    "timestamp": 1759902306.8483176
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_1bef9d66e0b3",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "```tool_code\nprint(thinking_capability.search_memory(query=\"Introduce yourself\"))\n```\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411471.805924
+      }
+    ],
+    "timestamp": 1764411473.1880913
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_de9db8275107",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "```tool_code\nprint(thinking_capability.search_memory(query=\"Introduce yourself\"))\n```\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411486.6325731
+      }
+    ],
+    "timestamp": 1764411487.6553702
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_1659eb2d34dc",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "ሄዳርስ"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411510.408541
+      }
+    ],
+    "timestamp": 1764411510.7935965
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_009b472f49b7",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिजाइन किया है। Good afternoon! दिल्ली में haze है लेकिन weather फिर भी अच्छा है। बताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411510.4253423
+      }
+    ],
+    "timestamp": 1764411510.8115623
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_2a1ef603cf94",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "हे चार एस नोटपैड खोल लोड"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411546.2445505
+      }
+    ],
+    "timestamp": 1764411547.0049198
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_54ab3d3ba57e",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "```tool_code\nprint(thinking_capability.execute_code(tools=[\"operating_system\"], code=\"operating_system.open_notepad()\"))\n```"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411546.25461
+      }
+    ],
+    "timestamp": 1764411547.0227702
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_de377ba5b827",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411565.3652868
+      }
+    ],
+    "timestamp": 1764411566.141541
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_daef43b53852",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ठीक है, नोटपैड खुल गया है। और क्या चाहिए, सर?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411565.3820336
+      }
+    ],
+    "timestamp": 1764411566.1643693
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_b63a2bf282e1",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411604.6302383
+      }
+    ],
+    "timestamp": 1764411605.6693873
+  },
+  {
+    "messages": [
+      {
+        "id": "item_e5731d4158d2",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "open notepad"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411604.635935
+      }
+    ],
+    "timestamp": 1764411605.7040465
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_dbab11bb8e04",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, नोटपैड खोल रहा हूँ। कोई और मदद चाहिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411621.672883
+      }
+    ],
+    "timestamp": 1764411621.7575428
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_718cc240333d",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "डायरेक्ट नोटपैड ग्रुप"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411729.3622935
+      }
+    ],
+    "timestamp": 1764411730.2948205
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_aee5985d5edb",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "माफ़ करना, मुझे समझ नहीं आया। क्या आप कह सकते हैं कि आप क्या चाहते हैं?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411729.3764675
+      }
+    ],
+    "timestamp": 1764411730.3194227
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_7b3c728b54c4",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "ये जाट नोट पैड खोलो"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411736.8824792
+      }
+    ],
+    "timestamp": 1764411737.3843122
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_90c254aa5611",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, मैं नोटपैड खोल रहा हूँ।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411736.8964167
+      }
+    ],
+    "timestamp": 1764411737.4056113
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_7f01736b2a65",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे गौरव सचदेवा ने डिज़ाइन किया है। Good afternoon! दिल्ली में haze है लेकिन मौसम फिर भी ठीक है। बताइए गौरव सचदेवा सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411796.7191455
+      }
+    ],
+    "timestamp": 1764411797.7330308
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_3a8b0af311c8",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "नमस्ते! मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे आदित्य ने डिज़ाइन किया है। Good afternoon! दिल्ली में मौसम थोड़ा धुंधला है, लेकिन उम्मीद है कि आपका दिन शानदार होगा। बताइए आदित्य सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764411877.6440182
+      }
+    ],
+    "timestamp": 1764411878.7341425
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_a81b0465ea92",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे आदित्य ने डिज़ाइन किया है। Good afternoon! दिल्ली में haze है लेकिन weather बहुत अच्छा है। बताइए आदित्य सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764412074.0588942
+      }
+    ],
+    "timestamp": 1764412075.1205528
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_79f1e5a49ce2",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे आदित्य ने डिज़ाइन किया है। Good afternoon! दिल्ली में haze है लेकिन weather बहुत अच्छा है। बताइए आदित्य सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764412110.153151
+      }
+    ],
+    "timestamp": 1764412112.2544591
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_5868b216d487",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "ता का वेदर क्या है"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764412150.314035
+      }
+    ],
+    "timestamp": 1764412150.4041042
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_9e5a451b0e4e",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Weather in Delhi:\n- Condition: Haze\n- Temperature: 25.05°C\n- Humidity: 25%\n- Wind Speed: 3.6 m/s"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764412150.3269067
+      }
+    ],
+    "timestamp": 1764412150.4240928
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_bcfe35d48ce5",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "टाइम दे बट"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764412157.0557942
+      }
+    ],
+    "timestamp": 1764412157.4428124
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_479bb8f584c5",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "अभी 3:57 PM बजे हैं। क्या आप कुछ और जानना चाहेंगे?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764412157.065961
+      }
+    ],
+    "timestamp": 1764412157.4571757
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_6919bb2e564a",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "जर्नी एनटर्न काम कर रहे हैं"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764412175.2810936
+      }
+    ],
+    "timestamp": 1764412175.4974196
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_7fa0283b9d25",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "क्षमा करें, मुझे यह समझ नहीं आया। क्या आप फिर से कह सकते हैं?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764412175.2904243
+      }
+    ],
+    "timestamp": 1764412175.5134869
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_0682e093e52a",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूँ, आपका पर्सनल एआई असिस्टेंट, जिसे आदित्य ने डिज़ाइन किया है। Good afternoon! दिल्ली में मौसम थोड़ा धुंधला है, लेकिन उम्मीद है कि आपका दिन बिलकुल साफ़ होगा। बताइए आदित्य सर, मैं आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764412253.6833622
+      }
+    ],
+    "timestamp": 1764412254.6991127
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_bd67c26307fc",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूं, आपका पर्सनल"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764425906.1781158
+      }
+    ],
+    "timestamp": 1764425907.1899698
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_1b4a6631d4ab",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "เออ"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764425921.5744731
+      }
+    ],
+    "timestamp": 1764425922.36206
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_f50642e5d3f0",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ये तो एक मजेदार गाना लग रहा है। क्या आप चाहते हैं कि मैं इसे पहचानूँ और आपको बताऊँ ये कौन सा गाना है?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764425921.627377
+      }
+    ],
+    "timestamp": 1764425922.41565
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_43b052e61109",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे आदित्य सर ने डिजाइन किया है। Good evening, Sir! काफी देर हो चुकी है सर, लेकिन systems अभी भी active हैं। बताइए आदित्य सर, मैं आज आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427423.0729215
+      }
+    ],
+    "timestamp": 1764427424.0916266
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_6051bca821ae",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, क्या आप बता सकते हैं कि 'open note fire' से आपका क्या मतलब है? क्या आप चाहते हैं कि मैं कोई नोटपैड application"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427441.2511284
+      }
+    ],
+    "timestamp": 1764427441.2750514
+  },
+  {
+    "messages": [
+      {
+        "id": "item_7bf4542c308a",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "notepad open"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427441.2571876
+      }
+    ],
+    "timestamp": 1764427441.3177454
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_71fefa00ae4b",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "Service open note fire."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427444.3899362
+      }
+    ],
+    "timestamp": 1764427445.388056
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_d03fd46992d5",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Ok Sir. Notepad open करने के लिए, क्या आप चाहेंगे कि मैं कोई workflow ट्रिगर करूँ?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427454.3843298
+      }
+    ],
+    "timestamp": 1764427454.636673
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_ce153166762e",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "Hadi arviz."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427471.9121928
+      }
+    ],
+    "timestamp": 1764427472.7745373
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_7699615eb1c1",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Aaditya सर, मैं आपके लिए यहाँ हूँ। क्या आप कुछ और पूछना चाहेंगे?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427471.932138
+      }
+    ],
+    "timestamp": 1764427472.7947164
+  },
+  {
+    "messages": [
+      {
+        "id": "item_6fcc90a2fbbf",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "open notepad through workflow"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427484.3279939
+      }
+    ],
+    "timestamp": 1764427486.790074
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_922a7f3472d6",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427486.9236147
+      }
+    ],
+    "timestamp": 1764427487.8520796
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c55535e28bc9",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "माफ़ कीजिए सर, workflow में एक internal error आ गया है। मैं अभी notepad open नहीं कर पा रहा हूँ। क्या आप कुछ और try करना चाहेंगे, या मैं थोड़ी देर बाद फिर से कोशिश करूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427501.100681
+      }
+    ],
+    "timestamp": 1764427502.0702565
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_5f85ab364bf0",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे आदित्य सर ने डिजाइन किया है। Good evening, Sir! काफी देर हो चुकी है सर, लेकिन systems अभी भी active हैं। बताइए आदित्य सर, मैं आज आपकी किस प्रकार सहायता कर सकता हूँ?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427520.0574486
+      }
+    ],
+    "timestamp": 1764427520.2226229
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_f492760516cb",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं Jarvis हूं, आपका personal AI assistant, जिसे Aaditya सर ने design किया है। Good evening, Sir! काफ़ी देर हो चुकी है सर, लेकिन systems अभी भी active हैं। बताइए Aaditya sir, मैं आज आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427680.6364307
+      }
+    ],
+    "timestamp": 1764427681.6467667
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_cf723e3a743b",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "There is open notepad."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427693.2856874
+      }
+    ],
+    "timestamp": 1764427693.739588
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_16877218c436",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Okay Sir, मैं अभी notepad open कर देता हूँ। क्या और कुछ है जिसकी आपको ज़रूरत है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764427693.3161159
+      }
+    ],
+    "timestamp": 1764427693.78437
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_9d30e79bc46e",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे आदित्य सर ने डिजाइन किया है। Good evening, Sir! काफी देर हो चुकी है सर, लेकिन systems अभी भी active हैं। बताइए आदित्य सर, मैं आज आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428448.5632133
+      }
+    ],
+    "timestamp": 1764428448.7566357
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_6ec0f27b2871",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "नोट ओपन करो"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428474.6694176
+      }
+    ],
+    "timestamp": 1764428475.0670524
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_e7168aeea375",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, नोटपैड ओपन कर देता हूँ। माफ़ करना सर, मुझे notepad.exe नहीं मिला। क्या आप सुनिश्चित कर सकते हैं कि यह आपके सिस्टम पर install है और आपके सिस्टम के PATH में है? क्या आप चाहते हैं कि मैं कोई और प्रोग्राम खोलने की कोशिश करूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428474.705549
+      }
+    ],
+    "timestamp": 1764428475.1246855
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_08004002d967",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "नोटपोड ओपन करो"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428565.0029728
+      }
+    ],
+    "timestamp": 1764428565.0592697
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_58ae1c464f02",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Okay sir, notepad open कर देता हूँ। आदित्य सर, मुझे अभी भी notepad.exe नहीं मिल रहा है। क्या आप सुनिश्चित कर सकते हैं कि आपके सिस्टम में notepad installed है और properly configured है? अगर ये install नहीं है तो शायद install करना पड़ेगा। क्या आप कोई और application open करवाना चाहेंगे?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428565.170608
+      }
+    ],
+    "timestamp": 1764428566.1490946
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_fe26e6218d69",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428575.1671457
+      }
+    ],
+    "timestamp": 1764428575.3182142
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_338a51863a13",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "समझ नहीं पाया सर, क्या आप repeat करेंगे?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428575.2218528
+      }
+    ],
+    "timestamp": 1764428575.4032404
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_f7231319390e",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "बुक के द्वारा नोटपैड ओपन करना है? क्या आप किसी specific book के बारे में बात कर रहे हैं? क्या आप मुझे book का नाम बताएंगे ताकि मैं देख सकूँ कि क्या किया जा सकता है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428594.0961738
+      }
+    ],
+    "timestamp": 1764428594.5917714
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_9f00429b3d0f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं Jarvis हूं, आपका personal AI assistant, जिसे Aaditya सर ने design किया है। Good evening, Sir! काफी देर हो चुकी है सर, लेकिन systems अभी भी active हैं। बताइए Aaditya sir, मैं आज आपकी किस प्रकार सहायता कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428673.4286203
+      }
+    ],
+    "timestamp": 1764428674.4432402
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_2ea8475b9eba",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "open notepad"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428690.6755364
+      }
+    ],
+    "timestamp": 1764428690.721267
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_22ab4f150e6e",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, अभी notepad खोलता हूँ।\n लगता है notepad.exe मिल नहीं रहा है। क्या आप sure हैं कि आपके system में notepad installed है? अगर है, तो क्या आप उसका exact path बता सकते हैं?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428690.79435
+      }
+    ],
+    "timestamp": 1764428691.7830853
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_bf74ffd71b5c",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "<noise>"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428705.803111
+      }
+    ],
+    "timestamp": 1764428705.9136093
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_2534ffa92189",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ठीक है, कोई बात नहीं। क्या आप कुछ और"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428705.8493514
+      }
+    ],
+    "timestamp": 1764428705.9511437
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_60d8046a6e3f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं जार्विस हूं, आपका पर्सनल एआई असिस्टेंट, जिसे आदित्य सर ने डिज़ाइन किया है। Good evening, Sir! काफी देर हो चुकी है"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428754.6487708
+      }
+    ],
+    "timestamp": 1764428754.6697774
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_f5b4722fa61c",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "นี่"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428763.245512
+      }
+    ],
+    "timestamp": 1764428763.7525916
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_34a8a119336d",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Sorry, मुझे समझ नहीं आया। क्या आप repeat कर सकते हैं?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428763.2966034
+      }
+    ],
+    "timestamp": 1764428763.7878582
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_93d70da79482",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "नोटपोड ओपन करो"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428773.5310442
+      }
+    ],
+    "timestamp": 1764428773.920354
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_0385782d31f7",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, नोटपैड ओपन करने के लिए क्या नोट करना है, बताइए?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428773.5940413
+      }
+    ],
+    "timestamp": 1764428774.0012152
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_6a6a6d73c221",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "नोट ओपन करो एंड इट इन के थ्रू"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428846.0180354
+      }
+    ],
+    "timestamp": 1764428846.589643
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_d3c10f216a4b",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "माफ़ कीजिए, \"इट इन के थ्रू\" का क्या मतलब है? क्या आप कृपया और स्पष्ट कर सकते हैं?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428846.1402724
+      }
+    ],
+    "timestamp": 1764428846.7029574
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_97968fb82f92",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "नोट ओपन करो"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428864.0190678
+      }
+    ],
+    "timestamp": 1764428864.9625354
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_160861ee43de",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ओके, मैं समझ गया। क्या आप चाहते हैं कि मैं एक नोटपैड ओपन करूं जिसमें \"नोट ओपन करो\" लिखा हो?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428864.0756638
+      }
+    ],
+    "timestamp": 1764428865.045729
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_2f4b72aff90c",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "اه اجازه"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428874.4311101
+      }
+    ],
+    "timestamp": 1764428875.1541898
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_2f2ae9afbf12",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428874.466178
+      }
+    ],
+    "timestamp": 1764428875.228976
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_37f488ce6d39",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Aaditya सर, मुझे माफ़ करना, लेकिन एक internal error आई है। मैं अभी आपके लिए नोटपैड में \"नोट ओपन करो\" नोट नहीं कर पाया। क्या आप थोड़ी देर बाद फिर से try करना चाहेंगे, या मैं कुछ और try करूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764428891.0054092
+      }
+    ],
+    "timestamp": 1764428891.41918
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_3fc13a969acf",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "જ્યારે નોટ પડન કરો"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429025.231541
+      }
+    ],
+    "timestamp": 1764429025.3437605
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_2d55ab679773",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "मैं नोटपैड ओपन करने की कोशिश कर रहा हूँ। क्या आप कोई और मदद चाहते हैं?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429025.256248
+      }
+    ],
+    "timestamp": 1764429025.3896885
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_df46c0e7ac64",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "Yo"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429057.8978593
+      }
+    ],
+    "timestamp": 1764429058.5753262
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_22260e7e06e5",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "यो? और कुछ चाहिए, आदित्य सर?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429057.9201493
+      }
+    ],
+    "timestamp": 1764429058.6411462
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_d85f014b7844",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "జస్ట్ నోట్పే ఓపెన్ గారు"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429090.8032682
+      }
+    ],
+    "timestamp": 1764429090.866257
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_e9132201e3c3",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Aaditya सर, नोटपैड ओपन करने में अभी भी दिक्कत आ रही है। क्या आप कुछ और करना चाहेंगे या फिर मैं नोटपैड ओपन करने की फिर से कोशिश करूँ?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429090.8298655
+      }
+    ],
+    "timestamp": 1764429090.912919
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_af701e16a12d",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "फिर से कोशिश करो"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429108.8666234
+      }
+    ],
+    "timestamp": 1764429109.088063
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_d25bc1a32f7d",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429108.8845482
+      }
+    ],
+    "timestamp": 1764429109.1166794
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_d82364f526ff",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, एक बार और कोशिश करते हैं।\nआदित्य सर, मुझे माफ़ करना, लेकिन अभी भी internal error आ रही है। मैं अभी नोटपैड ओपन नहीं कर पा रहा हूँ। शायद सिस्टम में कुछ प्रॉब्लम है। क्या आप थोड़ी देर बाद फिर से ट्राई करना चाहेंगे, या मैं कोई और काम करूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429128.9354448
+      }
+    ],
+    "timestamp": 1764429129.2689354
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_b2fcf40e5c3f",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "సో"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429181.2175004
+      }
+    ],
+    "timestamp": 1764429181.5338109
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_efa4eafbff29",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "आप जो बोल रहे हैं, मैं उसे समझने की कोशिश कर रहा हूँ। क्या आप कृपया फिर से बोल सकते हैं?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429181.2335954
+      }
+    ],
+    "timestamp": 1764429181.572191
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_038ed859497e",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "नोटपैड ओपन करना वहां पर"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429282.1538699
+      }
+    ],
+    "timestamp": 1764429283.1165175
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_f6989ce24e04",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "\"वहाँ पर\" का क्या मतलब है? क्या आप कोई specific location या application बताना चाहते हैं जहाँ मैं नोटपैड ओपन करूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429284.4084873
+      }
+    ],
+    "timestamp": 1764429285.1503127
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_6f6528d8af81",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "नोट ओपन करो"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429292.8248641
+      }
+    ],
+    "timestamp": 1764429293.2165349
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_bc849f807a48",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429292.83734
+      }
+    ],
+    "timestamp": 1764429293.252743
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_7caa1c67e12b",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ओके, मैं फिर से कोशिश करता हूँ।\nआदित्य सर, मुझे माफ़ करना, लेकिन अभी भी internal error आ रही है। शायद सिस्टम में कुछ प्रॉब्लम है। क्या आप थोड़ी देर बाद फिर से ट्राई करना चाहेंगे या फिर कोई और काम है जो मैं कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429315.4744246
+      }
+    ],
+    "timestamp": 1764429316.3776581
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_b60969414982",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "नोटपैड ओपन करो वापस से"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429495.423492
+      }
+    ],
+    "timestamp": 1764429496.2608352
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_e7c52b12efd6",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429495.4465716
+      }
+    ],
+    "timestamp": 1764429496.290924
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_04d5774582e6",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, Aaditya सर, मैं एक बार और कोशिश करूँगा। मैं समझ सकता हूँ कि यह frustrate करने वाला है।\nAaditya सर, मुझे बहुत अफ़सोस है, लेकिन internal error अभी भी बनी हुई है। नोटपैड अभी भी ओपन नहीं हो रहा है। शायद सिस्टम में कोई बड़ी प्रॉब्लम है जिसे ठीक करने की ज़रूरत है। क्या आप चाहेंगे कि मैं इसकी जानकारी Aaditya सर को दूँ, ताकि वो इसे देख सकें? या फ़िलहाल कोई और काम है जो मैं कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429523.0530322
+      }
+    ],
+    "timestamp": 1764429523.536063
+  },
+  {
+    "messages": [
+      {
+        "id": "item_90ab67557173",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "open notepad"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429606.6565862
+      }
+    ],
+    "timestamp": 1764429607.2059233
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_3780e7d09116",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "I am sorry, there seems to be an issue with the tool. Please try again in sometime.\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429612.2112808
+      }
+    ],
+    "timestamp": 1764429612.2580502
+  },
+  {
+    "messages": [
+      {
+        "id": "item_b7986b9045d5",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "try again"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429615.574514
+      }
+    ],
+    "timestamp": 1764429616.3184466
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_b444fc282aa8",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Hi.\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429618.3731766
+      }
+    ],
+    "timestamp": 1764429619.3735695
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_7f8c4b8bab3f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Okay, I will try again. What would you like me to do?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429627.0920246
+      }
+    ],
+    "timestamp": 1764429627.45769
+  },
+  {
+    "messages": [
+      {
+        "id": "item_6f59bd1cc370",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "ha"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429631.84416
+      }
+    ],
+    "timestamp": 1764429632.5067146
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_01c1fc72cb27",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "जी सर? क्या आप कुछ और कहना चाहेंगे?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429639.1534529
+      }
+    ],
+    "timestamp": 1764429639.5625
+  },
+  {
+    "messages": [
+      {
+        "id": "item_d077546d6dce",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "notepad kholo"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429644.6535075
+      }
+    ],
+    "timestamp": 1764429645.6247866
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_be662855494f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ठीक है सर।\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429645.8243861
+      }
+    ],
+    "timestamp": 1764429646.6645427
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_54f21f7280da",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, नोटपैड खोलने के लिए क्या नोट करना है, बताइए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429650.2996721
+      }
+    ],
+    "timestamp": 1764429650.7243388
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_4fdc9964af20",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429679.1744525
+      }
+    ],
+    "timestamp": 1764429679.9448576
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_5db08841f74f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ठीक है सर, क्या आप चाहते हैं कि मैं नोटपैड ओपन करूं जिसमें \"जारेस जैसे ओपन करूं \" लिखा हो?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764429679.1975143
+      }
+    ],
+    "timestamp": 1764429680.0199676
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_5742569ed1de",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "Hey there is notepad girl."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764430987.9186068
+      }
+    ],
+    "timestamp": 1764430988.1694825
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_894cec329548",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "\"हे देअर इज नोटपैड गर्ल\" नोट करना है? क्या यही सही है?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764430988.0145414
+      }
+    ],
+    "timestamp": 1764430988.241776
+  },
+  {
+    "messages": [
+      {
+        "id": "item_b7da198284cd",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "just open notepad"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764430995.3934896
+      }
+    ],
+    "timestamp": 1764430996.3217583
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_50eeebcbe6a2",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "\"जस्ट ओपन नोटपैड\" नोट करना है? क्या यही सही है?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764430999.9371328
+      }
+    ],
+    "timestamp": 1764431000.387361
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_2192564263ec",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431000.6873436
+      }
+    ],
+    "timestamp": 1764431001.442444
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_54df82c57ab1",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "नहीं नोट पैड खोलो"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431013.716489
+      }
+    ],
+    "timestamp": 1764431014.5238807
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_a16d6d0c23e5",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "क्या मैं सिर्फ़ \"नहीं नोट पैड खोलो\" नोटपैड में लिख दूँ?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431013.7350206
+      }
+    ],
+    "timestamp": 1764431014.567519
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_ae5e285d7a87",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "2020 एक गाली दो आदित्य को"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431037.4643288
+      }
+    ],
+    "timestamp": 1764431037.7762375
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_9f67ece31ef1",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "माफ़ कीजिए, मैं ऐसा नहीं कर सकता। मैं किसी को गाली नहीं दे सकता, क्योंकि मेरा उद्देश्य है सबकी हेल्प करना और किसी को ठेस नहीं पहुँचाना। क्या मैं कुछ और कर सकता हूँ आपकी मदद के लिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431037.4894962
+      }
+    ],
+    "timestamp": 1764431037.8285427
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_98635673268d",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "is open."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431530.1390967
+      }
+    ],
+    "timestamp": 1764431530.156287
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_ef994c5feb21",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Okay, मेरे पास अभी Delhi में haze है, temperature 17.05°C है, humidity 55% है, और हवा की speed 1.54 m/s है। Anything else जो मैं तेरे लिए कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431530.1963515
+      }
+    ],
+    "timestamp": 1764431531.1906946
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_3561a896b67f",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "There is open notepad."
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431546.5071802
+      }
+    ],
+    "timestamp": 1764431547.3271546
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_c5cf95696e78",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Alright, so, notepad खुला हुआ है। क्या तू कोई note create करना चाहेगा?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431546.5286224
+      }
+    ],
+    "timestamp": 1764431547.366674
+  },
+  {
+    "messages": [
+      {
+        "id": "item_3ba9e32bbfe1",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "open notepad"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431550.474016
+      }
+    ],
+    "timestamp": 1764431551.4163883
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_6bea2e3c7a3d",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Okay, notepad toh already खुला hua hai. Kya tu chahta hai ki main koi particular note create karu ya"
+        ],
+        "interrupted": true,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431562.3749564
+      }
+    ],
+    "timestamp": 1764431562.5263088
+  },
+  {
+    "messages": [
+      {
+        "id": "item_8ce0aaf1c140",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "nhi khula open notepad"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431562.3784802
+      }
+    ],
+    "timestamp": 1764431562.5754979
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_d7ef1b9e6a86",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431563.625588
+      }
+    ],
+    "timestamp": 1764431564.6179264
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_706353dfe566",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Okay, sorry, shayad main confuse ho gaya. Mujhe confirm karne de.Yaar, sorry, lagta hai mere automation system mein kuch problem hai. I am unable to open Notepad right now. Is there anything else I can help you with?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431582.176074
+      }
+    ],
+    "timestamp": 1764431582.7455893
+  },
+  {
+    "messages": [
+      {
+        "id": "item_8209ed2bb9c6",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "now try again"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431627.8236485
+      }
+    ],
+    "timestamp": 1764431628.1093605
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_6414748e702a",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431628.4023736
+      }
+    ],
+    "timestamp": 1764431629.1561892
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_42c0882bc63f",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Okay, let's try again. Ek baar aur try karte hai.Yaar, I'm really sorry, but it seems like my automation system is still not configured. I can't open Notepad right now. शायद main kuch aur try kar sakta hu? Kya tu chahta hai ki main Google Search karu?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431644.4080045
+      }
+    ],
+    "timestamp": 1764431645.2973285
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_ce8b647d28e6",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Okay. Agar notepad nahin khul raha hai toh, kya koi aur cheez hai jo tu chahta hai ki main karoon?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764431655.405248
+      }
+    ],
+    "timestamp": 1764431656.3724024
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_2d1e66eeadc2",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "हे जाविस नोटपैड म्हणून"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764493801.921071
+      }
+    ],
+    "timestamp": 1764493802.333028
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_edc90c512f66",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          ""
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764493801.99297
+      }
+    ],
+    "timestamp": 1764493802.4707394
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_86a997e5ff3e",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "ज़रूर, सर। मैं नोटपैड ओपन कर देता हूँ। सर, नोटपैड ओपन हो गया है। क्या आपको कुछ और चाहिए?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764493816.7315538
+      }
+    ],
+    "timestamp": 1764493817.6503289
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_1cf9ce03ec10",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "ओपन नोटपैड"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764493940.6230984
+      }
+    ],
+    "timestamp": 1764493941.226176
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_65138505c1d4",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "माफ़ कीजिए सर, मैंने पहले ही नोटपैड ओपन कर दिया है। क्या आप नोटपैड में कुछ टाइप करना चाहते हैं या कुछ और करवाना चाहते हैं?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764493940.6676028
+      }
+    ],
+    "timestamp": 1764493941.338197
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_9c91ae596e3e",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "वापस से खोलो नोट पर"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764493956.4818773
+      }
+    ],
+    "timestamp": 1764493957.4634583
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_f9664ae202f1",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "सर, मैं अभी वापस से नोटपैड ओपन कर देता हूँ। सर, नोटपैड फिर से ओपन हो गया है। क्या अब कुछ और है जो मैं आपके लिए कर सकता हूँ?\n"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764493956.5107555
+      }
+    ],
+    "timestamp": 1764493957.5154042
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_b8b4ecfb3f36",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "IT ALRIES"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764494097.2838962
+      }
+    ],
+    "timestamp": 1764494097.5568583
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_aa992adef281",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "Sir, आपका क्या मतलब है? क्या आप कुछ और स्पष्ट कर सकते हैं?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764494097.352934
+      }
+    ],
+    "timestamp": 1764494097.618437
+  },
+  {
+    "messages": [
+      {
+        "id": "GI_53a83155f545",
+        "type": "message",
+        "role": "user",
+        "content": [
+          "आज के वेदर क्या है"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764494122.7756772
+      }
+    ],
+    "timestamp": 1764494122.8044128
+  },
+  {
+    "messages": [
+      {
+        "id": "GR_f178b0b764a9",
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          "सर, दिल्ली में अभी धुंध है। तापमान 24.05°C है, आर्द्रता 27% है, और हवा की गति 4.63 m/s है। क्या आपको और कुछ जानना है?"
+        ],
+        "interrupted": false,
+        "transcript_confidence": null,
+        "hash": null,
+        "created_at": 1764494122.8903358
+      }
+    ],
+    "timestamp": 1764494123.8634036
+  }
+]

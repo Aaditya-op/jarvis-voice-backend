@@ -1,0 +1,275 @@
+# 🤖 JARVIS Voice Agent - Complete Automation Reference
+
+## 📱 Supported Applications
+
+### Windows & Cross-Platform
+```
+• Notepad (notepad)
+• Calculator (calculator)
+• Paint (paint)
+• WordPad (wordpad)
+• Excel (excel)
+• Word (word)
+• PowerPoint (powerpoint)
+• Outlook (outlook)
+• VS Code (vs_code)
+• Chrome (chrome)
+• Firefox (firefox)
+• Discord (discord)
+• Telegram (telegram)
+• WhatsApp (whatsapp)
+• Teams (teams)
+• Spotify (spotify)
+• VLC Player (vlc)
+• Task Manager (task_manager)
+• File Explorer (file_explorer)
+• Settings (settings)
+• Control Panel (control_panel)
+```
+
+---
+
+## 🎤 How to Command Jarvis (Hinglish Examples)
+
+### 1. Opening Applications
+
+```
+"Jarvis, notepad खोल दे"
+→ Opens Notepad
+
+"Jarvis, calculator चला दे"
+→ Opens Calculator
+
+"Jarvis, Chrome open कर"
+→ Opens Google Chrome
+
+"Jarvis, Excel खोल दे"
+→ Opens Microsoft Excel
+
+"Jarvis, VS Code खोल दे"
+→ Opens Visual Studio Code
+
+"Jarvis, Teams खोल दे"
+→ Opens Microsoft Teams
+
+"Jarvis, Discord खोल दे"
+→ Opens Discord
+```
+
+### 2. Opening Websites
+
+```
+"Jarvis, google.com खोल दे"
+→ Opens Google in default browser
+
+"Jarvis, youtube देख रहा हूँ"
+→ Opens YouTube
+
+"Jarvis, GitHub खोल दे"
+→ Opens GitHub
+
+"Jarvis, मुझे Amazon पर ले जा"
+→ Opens Amazon
+```
+
+### 3. File Operations
+
+```
+"Jarvis, एक file बना नाम से 'notes.txt'"
+→ Creates empty file named notes.txt
+
+"Jarvis, 'meeting.txt' में लिख - अगले सप्ताह की meeting 10 AM पर है"
+→ Creates file with content
+
+"Jarvis, 'myfile.txt' पढ़ दे"
+→ Reads and shows file content
+
+"Jarvis, 'oldfile.txt' delete कर दे"
+→ Deletes the file
+```
+
+### 4. Running System Commands
+
+```
+"Jarvis, मुझे अपना IP address बता"
+→ Runs ipconfig/ifconfig
+
+"Jarvis, सिस्टम की जानकारी दे"
+→ Shows system information
+
+"Jarvis, current time बता"
+→ Shows current time
+
+"Jarvis, directory की files दिखा"
+→ Lists files in current directory
+```
+
+### 5. Creating Notes (via n8n)
+
+```
+"Jarvis, एक note बना - कल doctor के पास जाना है"
+→ Creates a note
+
+"Jarvis, note save कर - client meeting 3 PM पर है"
+→ Saves note
+```
+
+### 6. Sending Emails (via n8n)
+
+```
+"Jarvis, email भेज boss को - meeting confirm करने के लिए"
+→ Sends email
+
+"Jarvis, message भेज team को - project update के साथ"
+→ Sends email
+```
+
+### 7. Calendar Events (via n8n)
+
+```
+"Jarvis, calendar में add कर - कल 10 AM को doctor appointment"
+→ Creates calendar event
+
+"Jarvis, meeting add कर - अगले सप्ताह सोमवार को team sync"
+→ Creates calendar event
+```
+
+---
+
+## 🛠️ Behind the Scenes - Technical Format
+
+### Format 1: Open App
+```json
+{
+  "task_type": "open_app",
+  "task_details": "notepad"
+}
+```
+
+### Format 2: Run Command
+```json
+{
+  "task_type": "run_command",
+  "task_details": "dir"
+}
+```
+
+### Format 3: Create File
+```json
+{
+  "task_type": "create_file",
+  "task_details": "filename.txt:This is content"
+}
+```
+
+### Format 4: Read File
+```json
+{
+  "task_type": "read_file",
+  "task_details": "path/to/file.txt"
+}
+```
+
+### Format 5: Delete File
+```json
+{
+  "task_type": "delete_file",
+  "task_details": "filename.txt"
+}
+```
+
+### Format 6: Open Website
+```json
+{
+  "task_type": "open_website",
+  "task_details": "google.com"
+}
+```
+
+### Format 7: System Info
+```json
+{
+  "task_type": "system_info",
+  "task_details": ""
+}
+```
+
+---
+
+## 🚀 Setup Instructions
+
+### 1. Install the file
+```bash
+# Save the automation files:
+- system_automation.py (local app launcher)
+- n8n_tool.py (for notes, emails, calendar)
+- agent.py (main agent with both tools registered)
+- Jarvis_prompts.py (updated with tool instructions)
+```
+
+### 2. Test it
+```bash
+python test_automation.py
+```
+
+### 3. Start Jarvis
+```bash
+python agent.py
+```
+
+---
+
+## 🔗 Available Tools in Jarvis
+
+| Tool | Purpose | Example |
+|------|---------|---------|
+| **system_automation** | Open apps, run commands, file operations | Open Notepad, Run dir command |
+| **n8n_automation_workflow** | Advanced tasks via webhook | Create notes, send emails, calendar events |
+| **Google Search** | Search information | "Search for Python tutorials" |
+| **Weather API** | Get weather data | "बताओ मौसम कैसा है" |
+
+---
+
+## ✅ What Works Now
+
+✓ Opening any installed application  
+✓ Running system commands  
+✓ Creating and managing files  
+✓ Opening websites  
+✓ Getting system information  
+✓ Creating notes (via n8n)  
+✓ Sending emails (via n8n)  
+✓ Creating calendar events (via n8n)  
+✓ Searching information  
+✓ Checking weather  
+
+---
+
+## 🎯 Tips for Best Results
+
+1. **Be Natural in Hinglish**: Jarvis understands natural Hinglish mixing
+2. **Clear Commands**: "Notepad खोल दे" works better than just "notepad"
+3. **Use Respectful Tone**: Jarvis responds better to respectful language
+4. **Specific Details**: More details = Better execution
+5. **Multiple Tasks**: You can chain tasks - "Chrome खोल, फिर Google खोल"
+
+---
+
+## 🐛 Debugging
+
+If something doesn't work:
+
+1. Check logs: `python agent.py` and watch for error messages
+2. Test directly: `python test_automation.py`
+3. Check .env file: Make sure N8N_WEBHOOK_URL is configured
+4. Check n8n: Make sure n8n is running at localhost:5678
+
+---
+
+## 📞 Support
+
+For issues or new features, check:
+- `.env` file configuration
+- n8n webhook status
+- System permissions for app launching
+- Available applications on your system
