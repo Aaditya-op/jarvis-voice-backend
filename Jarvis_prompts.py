@@ -16,7 +16,6 @@ async def get_weather_safe(city="Delhi"):
     try:
         if get_weather:
             result = await get_weather.ainvoke(city)
-            # You might want to translate this result if it's English
             return result if result else "मौसम की जानकारी उपलब्ध नहीं"
         return "मौसम की जानकारी उपलब्ध नहीं"
     except Exception as e:
@@ -134,19 +133,39 @@ async def generate_prompts_async():
     return instructions_prompt, Reply_prompts
 
 
+# ✅ FIXED: Proper async event loop handling
 def _load_prompts_sync():
-    """Load prompts synchronously"""
+    """Load prompts synchronously - FIXED VERSION"""
     try:
-        loop = asyncio.new_event_loop()
-        asyncio.set_event_loop(loop)
+        # Try to get existing event loop
+        try:
+            loop = asyncio.get_event_loop()
+            # On Windows, check if loop is closed
+            if loop.is_closed():
+                raise RuntimeError("Event loop is closed")
+        except RuntimeError:
+            # Create new event loop if none exists or it's closed
+            loop = asyncio.new_event_loop()
+            asyncio.set_event_loop(loop)
+        
+        # Run the async prompt generation
         instructions_prompt, Reply_prompts = loop.run_until_complete(generate_prompts_async())
-        loop.close()
         return instructions_prompt, Reply_prompts
+        
     except Exception as e:
         logger.error(f"Error loading prompts: {e}")
-        return "आप Jarvis हैं", "सेवा के लिए तैयार हूँ"
+        return (
+            "आप Jarvis हैं",
+            "सेवा के लिए तैयार हूँ"
+        )
 
 
+# ✅ Load prompts at module level with proper error handling
 logger.info("Loading Jarvis Prompts...")
-instructions_prompt, Reply_prompts = _load_prompts_sync()
-logger.info("✅ Professional Prompts loaded")
+try:
+    instructions_prompt, Reply_prompts = _load_prompts_sync()
+    logger.info("✅ Professional Prompts loaded successfully")
+except Exception as e:
+    logger.error(f"Failed to load prompts: {e}")
+    instructions_prompt = "आप Jarvis हैं"
+    Reply_prompts = "सेवा के लिए तैयार हूँ"
